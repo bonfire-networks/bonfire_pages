@@ -22,11 +22,15 @@ defmodule Bonfire.Pages.LiveHandler do
     with %{} <- current_user || {:error, "You must be logged in"},
          # fail before uploading
          %{valid?: true} <- Page.changeset(attrs),
-         uploaded_media <-
-           live_upload_files(
+         # an upload placed in the text gets its stored URL there
+         {attrs, uploaded_media} <-
+           live_upload_files_into(
+             attrs,
              current_user,
              params["upload_metadata"],
-             socket
+             socket,
+             # the composer's form sends the text under `post` (only `page` is merged into the top)
+             body_path: [:post, :post_content, :html_body]
            ),
          attrs <- Map.put(attrs, :uploaded_media, uploaded_media),
          opts <-
@@ -88,11 +92,15 @@ defmodule Bonfire.Pages.LiveHandler do
     with %{} <- current_user || {:error, "You must be logged in"},
          # fail before uploading
          %{valid?: true} <- Section.changeset(attrs),
-         uploaded_media <-
-           live_upload_files(
+         # an upload placed in the text gets its stored URL there
+         {attrs, uploaded_media} <-
+           live_upload_files_into(
+             attrs,
              current_user,
              params["upload_metadata"],
-             socket
+             socket,
+             # the composer's form sends the text under `post` (only `page` is merged into the top)
+             body_path: [:post, :post_content, :html_body]
            ),
          attrs <- Map.put(attrs, :uploaded_media, uploaded_media),
          opts <-
