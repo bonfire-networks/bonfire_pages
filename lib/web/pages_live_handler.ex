@@ -23,7 +23,7 @@ defmodule Bonfire.Pages.LiveHandler do
          # fail before uploading
          %{valid?: true} <- Page.changeset(attrs),
          # an upload placed in the text gets its stored URL there
-         {attrs, uploaded_media} <-
+         {attrs, uploaded_media} when is_map(attrs) <-
            live_upload_files_into(
              attrs,
              current_user,
@@ -93,7 +93,7 @@ defmodule Bonfire.Pages.LiveHandler do
          # fail before uploading
          %{valid?: true} <- Section.changeset(attrs),
          # an upload placed in the text gets its stored URL there
-         {attrs, uploaded_media} <-
+         {attrs, uploaded_media} when is_map(attrs) <-
            live_upload_files_into(
              attrs,
              current_user,
