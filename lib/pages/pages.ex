@@ -87,6 +87,9 @@ defmodule Bonfire.Pages do
   end
 
   def run_epic(type, options, module \\ __MODULE__, on \\ :page) do
+    # settings: acts read the user's settings (eg. to check which modules are enabled for them)
+    options = repo().maybe_preload_in_opts(options, :current_user, :settings)
+
     Bonfire.Epics.run_epic(module, type, Keyword.put(options, :on, on))
   end
 end
