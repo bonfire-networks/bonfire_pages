@@ -25,7 +25,7 @@ msgstr ""
 msgid "Add an existing section"
 msgstr ""
 
-#: lib/web/pages_live_handler.ex:149
+#: lib/web/pages_live_handler.ex:157
 #, elixir-autogen, elixir-format
 msgid "Added!"
 msgstr ""
@@ -35,12 +35,12 @@ msgstr ""
 msgid "Blog post"
 msgstr ""
 
-#: lib/web/views/edit_page_live.ex:24
+#: lib/web/views/edit_page_live.ex:25
 #, elixir-autogen, elixir-format
 msgid "Could not find the section to edit"
 msgstr ""
 
-#: lib/web/components/smart_inputs/create_page_live.sface:38
+#: lib/web/components/smart_inputs/create_page_live.sface:36
 #, elixir-autogen, elixir-format
 msgid "Create"
 msgstr ""
@@ -50,7 +50,7 @@ msgstr ""
 msgid "Create a page"
 msgstr ""
 
-#: lib/web/pages_live_handler.ex:55
+#: lib/web/pages_live_handler.ex:59
 #, elixir-autogen, elixir-format
 msgid "Created!"
 msgstr ""
@@ -60,20 +60,20 @@ msgstr ""
 msgid "Delete this section"
 msgstr ""
 
-#: lib/web/components/smart_inputs/create_page_live.sface:58
-#: lib/web/components/smart_inputs/edit_section_live.sface:75
+#: lib/web/components/smart_inputs/create_page_live.sface:56
+#: lib/web/components/smart_inputs/edit_section_live.sface:73
 #, elixir-autogen, elixir-format
 msgid "Description"
 msgstr ""
 
 #: lib/web/components/page_edit_preview_live.sface:31
-#: lib/web/components/smart_inputs/edit_section_live.sface:54
+#: lib/web/components/smart_inputs/edit_section_live.sface:52
 #, elixir-autogen, elixir-format
 msgid "Edit"
 msgstr ""
 
 #: lib/web/views/edit_page_live.ex:12
-#: lib/web/views/edit_page_live.ex:47
+#: lib/web/views/edit_page_live.ex:49
 #: lib/web/views/page_editable_live.ex:11
 #: lib/web/views/page_editable_live.ex:31
 #, elixir-autogen, elixir-format
@@ -90,22 +90,22 @@ msgstr ""
 msgid "Edit this section"
 msgstr ""
 
-#: lib/web/components/smart_inputs/edit_section_live.sface:66
+#: lib/web/components/smart_inputs/edit_section_live.sface:64
 #, elixir-autogen, elixir-format
 msgid "Enter a name for a new section"
 msgstr ""
 
-#: lib/web/components/smart_inputs/create_page_live.sface:67
+#: lib/web/components/smart_inputs/create_page_live.sface:65
 #, elixir-autogen, elixir-format
 msgid "Enter a plain text summary for the page (useful for showing in page lists, and for search engines)..."
 msgstr ""
 
-#: lib/web/components/smart_inputs/create_page_live.sface:49
+#: lib/web/components/smart_inputs/create_page_live.sface:47
 #, elixir-autogen, elixir-format
 msgid "Enter a title"
 msgstr ""
 
-#: lib/web/components/smart_inputs/edit_section_live.sface:84
+#: lib/web/components/smart_inputs/edit_section_live.sface:82
 #, elixir-autogen, elixir-format
 msgid "Enter the markdown, liquid, and/or HTML for the new section..."
 msgstr ""
@@ -115,8 +115,6 @@ msgstr ""
 msgid "New post"
 msgstr ""
 
-#. URLs: https://campground.bonfire.cafe/notifications https://campground.bonfire.cafe/post/01KY7PMZP5Q4CFEXPMZZSH672M https://campground.bonfire.cafe/post/01KY7PMXFJZ3TQV1AMR0RSGFKK https://campground.bonfire.cafe/feed/local
-#: lib/web/components/smart_inputs/create_page_live.ex:38
 #: lib/web/views/page_live.ex:18
 #, elixir-autogen, elixir-format
 msgid "Page"
@@ -133,7 +131,6 @@ msgstr ""
 msgid "Page settings"
 msgstr ""
 
-#. URLs: https://campground.bonfire.cafe/settings/instance/extensions https://campground.bonfire.cafe/settings/user/extensions
 #: lib/web/views/pages_live.ex:4
 #: lib/web/views/pages_live.ex:18
 #: lib/web/views/pages_live.sface:7
@@ -172,12 +169,12 @@ msgstr ""
 msgid "Publish"
 msgstr ""
 
-#: lib/web/pages_live_handler.ex:167
+#: lib/web/pages_live_handler.ex:175
 #, elixir-autogen, elixir-format
 msgid "Removed!"
 msgstr ""
 
-#: lib/web/pages_live_handler.ex:118
+#: lib/web/pages_live_handler.ex:126
 #, elixir-autogen, elixir-format
 msgid "Section saved!"
 msgstr ""
@@ -192,8 +189,8 @@ msgstr ""
 msgid "Tags"
 msgstr ""
 
-#: lib/web/components/smart_inputs/create_page_live.sface:45
-#: lib/web/components/smart_inputs/edit_section_live.sface:61
+#: lib/web/components/smart_inputs/create_page_live.sface:43
+#: lib/web/components/smart_inputs/edit_section_live.sface:59
 #, elixir-autogen, elixir-format
 msgid "Title"
 msgstr ""
@@ -215,15 +212,18 @@ msgstr ""
 msgid "page"
 msgstr ""
 
-#. URLs: https://campground.bonfire.cafe/settings/instance/extensions https://campground.bonfire.cafe/settings/user/extensions
 #: lib/web/views/pages_live.ex:7
 #: lib/web/views/pages_live.ex:7
 #, elixir-autogen, elixir-format
 msgid "Create and edit simple webpages."
 msgstr ""
 
-#. URLs: https://campground.bonfire.cafe/notifications https://campground.bonfire.cafe/post/01KY7PMZP5Q4CFEXPMZZSH672M https://campground.bonfire.cafe/post/01KY7PMXFJZ3TQV1AMR0RSGFKK https://campground.bonfire.cafe/feed/local
-#: lib/web/components/smart_inputs/edit_section_live.ex:37
+#: lib/web/components/smart_inputs/create_page_live.ex:39
 #, elixir-autogen, elixir-format
-msgid "Section"
+msgid "Create page"
+msgstr ""
+
+#: lib/web/components/smart_inputs/edit_section_live.ex:39
+#, elixir-autogen, elixir-format
+msgid "Create section"
 msgstr ""
