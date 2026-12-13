@@ -3,7 +3,6 @@
     for={%{}}
     as={:page}
     submit="Bonfire.Pages:create_page"
-    action="Bonfire.Pages:create_page"
     opts={
       autocomplete: "off",
       "phx-target": "#smart_input"

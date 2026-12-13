@@ -19,7 +19,6 @@
     for={%{}}
     as={:section}
     submit="Bonfire.Pages:edit_section"
-    action="Bonfire.Pages:edit_section"
     opts={
       autocomplete: "off",
       "phx-target": "#smart_input"
