@@ -61,8 +61,8 @@ defmodule Bonfire.Pages do
   end
 
   def create(options \\ []) do
-    # TODO: sanitise HTML to a certain extent depending on is_admin and/or boundaries
-    run_epic(:create, options ++ [do_not_strip_html: true])
+    # sanitised on writing, keeping the layout classes a page is written with
+    run_epic(:create, options ++ [sanitise: :page])
   end
 
   def query(filters, _opts \\ []) do

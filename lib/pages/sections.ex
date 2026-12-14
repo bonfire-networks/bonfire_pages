@@ -29,7 +29,7 @@ defmodule Bonfire.Pages.Sections do
     with {:ok, %{id: id} = published} <-
            Bonfire.Pages.run_epic(
              :upsert,
-             options ++ [do_not_strip_html: true],
+             options ++ [sanitise: :page],
              __MODULE__,
              :section
            ) do
