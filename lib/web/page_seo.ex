@@ -4,7 +4,7 @@ defimpl SEO.Site.Build, for: Bonfire.Pages.Page do
 
   def build(page, conn) do
     SEO.Site.build(
-      title: e(page, :post_content, :title, nil),
+      title: e(page, :post_content, :name, nil),
       description: Pages.summary(page)
     )
   end
@@ -28,7 +28,7 @@ defimpl SEO.OpenGraph.Build, for: Bonfire.Pages.Page do
 
   def build(page, conn) do
     SEO.OpenGraph.build(
-      title: e(page, :post_content, :title, nil),
+      title: e(page, :post_content, :name, nil),
       type_detail:
         SEO.OpenGraph.Article.build(
           published_time: DatesTimes.date_from_pointer(page),
